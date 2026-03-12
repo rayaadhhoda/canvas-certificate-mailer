@@ -1,0 +1,10 @@
+{
+    "_comment": "Copy to email_overrides.json. Add entries for students whose names don't map cleanly to first.last@yourinstitution.edu. Never commit email_overrides.json as it contains student PII.",
+    "overrides": {
+        "Example Student Name": {
+            "_auto_derived": "example.name@yourinstitution.edu",
+            "email": "correct.email@yourinstitution.edu",
+            "_note": "Reason for override"
+        }
+    }
+}

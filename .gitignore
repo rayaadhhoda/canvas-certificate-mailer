@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local Data files
+*.csv
+canvas_emails.json
+bounced_canvas_ids.json
+certificate_registry.json
+email_config.json
+email_overrides.json
+
+# Certificates directory
+certificates/
+*.pdf
+
+# Exception for template
+!AI Literacy Essentials Certificate.pdf
+
+# Mac OS
+.DS_Store

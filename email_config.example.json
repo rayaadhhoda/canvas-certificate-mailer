@@ -1,0 +1,13 @@
+{
+    "_comment": "Copy this file to email_config.json and fill in your credentials. Never commit email_config.json.",
+    "canvas_token": "YOUR_CANVAS_API_TOKEN",
+    "canvas_base_url": "https://YOUR_INSTITUTION.instructure.com",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "smtp_user": "sender@yourinstitution.edu",
+    "smtp_password": "YOUR_GMAIL_APP_PASSWORD",
+    "from_name": "Your Program Name",
+    "from_address": "sender@yourinstitution.edu",
+    "email_subject": "Your Certificate of Completion 🎓",
+    "email_body": "Dear {first_name},\n\nCongratulations on successfully completing the program!\n\nPlease find your certificate of completion attached.\n\nBest regards,\nYour Name\nYour Title\nYour Institution"
+}
